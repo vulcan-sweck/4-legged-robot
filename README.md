@@ -8,6 +8,7 @@ You type a word such as `wave` on your computer, it travels down the USB cable t
 ![The spider robot walking and turning on a tiled floor](docs/images/demo.gif)
 
 <!-- Walkthrough video: on GitHub, edit this file and drag the video onto the empty line below. -->
+https://github.com/user-attachments/assets/11385376-bf51-432b-b72c-8d8cdbbd4e76
 
 ## What you need
 - An ESP8266 board (a NodeMCU v2 sitting on a breakout board is assumed)
